@@ -1,0 +1,28 @@
+0:00 Jo: This is Ship It Anyway, a podcast about building software with other humans. I'm Jo.
+0:06 Jo: With me is Amara, who ran customer support for ten years and now runs product.
+0:12 Amara: Hello. I still have the headset. I keep it as a warning.
+0:17 Jo: Quick housekeeping. The live show has moved to the twelfth, and tickets you already have will still work.
+0:24 Jo: So, support to product. Is that a common move?
+0:28 Amara: It's more common than it used to be. There are a few paths. Some companies have a program for it.
+0:36 Jo: What did support teach you that product people don't know?
+0:40 Amara: That the bug report is never the bug. We had a customer who wrote in every single week to say the export button was broken. Every week we tested it, and every week it worked.
+0:54 Amara: Finally I called her. She was clicking export, and then sitting there, waiting for something to happen. The file had been landing in her downloads folder for five months. She had a hundred and forty copies.
+1:08 Jo: No.
+1:09 Amara: A hundred and forty. The button worked perfectly. We just never told her it had worked. We added one line of text that said your file is ready, and those tickets stopped.
+1:22 Jo: Let me tell you about today's sponsor. Queueless is a help desk that puts every message in one inbox.
+1:30 Jo: Small teams can start for free, and there's a discount for listeners. The link is in the show notes.
+1:37 Jo: Back to Amara. What tools does your team use day to day?
+1:42 Amara: The usual ones. A tracker, a chat tool, a document tool. We change them more often than we should.
+1:50 Jo: What's a decision you got wrong?
+1:53 Amara: I killed a feature because only two percent of people used it. The data was very clear. I was very pleased with myself.
+2:02 Amara: It turned out that two percent was the person in each company who did the payroll. We had removed it for two percent of the users and broken payday for almost everybody.
+2:15 Jo: How long until you found out?
+2:17 Amara: Friday. We found out on Friday. Now when somebody shows me a small number, my first question is, who are they, and what happens to everyone else if they can't do their job?
+2:31 Jo: That's so good. How do you handle roadmaps?
+2:34 Amara: We have a quarterly one and we review it. It's fairly standard. There's a document.
+2:40 Jo: What about angry customers? You must have a method.
+2:44 Amara: I do. An angry customer still wants it to work. The one to worry about is the polite one who says no problem at all, and then you never hear from them again.
+2:57 Amara: So I used to tell new people, if someone is shouting at you, congratulations, they haven't left yet. You still have a chance. The quiet ones have already made up their mind.
+3:10 Jo: I'm going to think about that all day.
+3:13 Amara: Sorry. And thank you.
+3:15 Jo: Amara, thank you so much. Links to everything are in the notes. See you next time.
